@@ -5,7 +5,7 @@
             "type": "node",
             "request": "launch",
             "program": "${workspaceFolder}/bin/wtm.js",
-            "args": ["questionnaire.json", "--pretty"],
+            "args": ["questionnaire.json"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "skipFiles": ["<node_internals>/**"]
