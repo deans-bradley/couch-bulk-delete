@@ -1,0 +1,628 @@
+{
+  "questionnaire": [
+    {
+      "questionNumber": 1,
+      "question": "Het jy al ooit positief getoets vir MIV?",
+      "section": "Permanente Uitsluitings",
+      "info": "As jy al ooit positief getoets het vir MIV, mag jy ongelukkig nie bloed skenk nie (selfs al is jy op behandeling en het ’n lae virale lading), aangesien hierdie infeksie aan die persoon wat jou bloed ontvang, oorgedra kan word.",
+      "pulseQuestionNumber": 1,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 2,
+      "question": "Het jy al ooit ’n beroerte gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie, aangesien die verlies van bloed tydens die prosedure jou bloeddruk kan verlaag en jou in gevaar kan stel om weer ’n beroerte te kry.",
+      "pulseQuestionNumber": 30,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 3,
+      "question": "Is jy al ooit met hepatitis C gediagnoseer?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie (selfs al is jy volledig behandel vir hepatitis C), aangesien daar moontlik steeds teenliggaampies in jou bloed kan wees wat tydens toetse opgespoor word. Al het jy nie ’n aktiewe infeksie nie, aktiveer hierdie teenliggaampies ’n positiewe toetsuitslag op ons toetsmasjiene.",
+      "pulseQuestionNumber": 46,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 4,
+      "question": "Het jy al ooit beenmurg- of bloedkanker gehad (bv. leukemie, limfoom, multipel myeloom), of word jy tans behandel vir ’n bloedsiekte (bv. hemofilie, von Willebrand-siekte, proteïen C- of S-gebrek)?",
+      "section": "Permanente Uitsluitings",
+      "info": "Selfs al is jy in remissie van een van hierdie kankers of bloedsiektes, mag jy ongelukkig nooit bloed skenk nie, aangesien hierdie toestande onderliggende afwykings van die bloed- en beenmurgstelsels is.",
+      "pulseQuestionNumber": 33,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 5,
+      "question": "Het jy al ooit ’n aneurisme gehad (d.w.s. ’n abnormale swel of uitbulting in die wand van ’n bloedvat)?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig is dit nie veilig om bloed te skenk as jy al ’n aneurisme gehad het nie (behalwe ’n Berry-aneurisme in die brein wat chirurgies behandel is meer as drie jaar gelede), aangesien die verandering in bloeddruk weens bloedskenking bloeding kan veroorsaak.",
+      "pulseQuestionNumber": 37,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 6,
+      "question": "Het jy al ooit ’n kopbesering of infeksie in die brein gehad (bv. enkefalitis) wat ernstige breinskade veroorsaak het, insluitend aanvalle (stuiptrekkings), fisieke gestremdheid of geestelike/geheueprobleme?",
+      "section": "Permanente Uitsluitings",
+      "info": "You cannot donate blood if you have had a severe brain injury as this may have resulted in decreased mental performance or memory issues that result in you being unable to complete the donor questionnaire accurately. Brain injuries can also make people prone to having seizures (fits) that could be stimulated by blood donation.",
+      "pulseQuestionNumber": 40,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 7,
+      "question": "Ervaar jy gereeld geheueverlies as gevolg van enige tipe demensie (bv. Alzheimer)?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk as jy aan geheueverlies ly wat jou daartoe kan lei om die vraelys onakkuraat te beantwoord nie. Dit kan jou en die persoon wat jou bloed ontvang, in gevaar stel aangesien jy moontlik nie belangrike inligting sal kan onthou nie.",
+      "pulseQuestionNumber": 48,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 8,
+      "question": "Ly jy tans aan ’n ernstige geestesiekte, soos skisofrenie of psigose, wat nie met medikasie beheer kan word nie?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk as jy aan ’n geestesiekte ly wat veroorsaak dat jy die vraelys onakkuraat beantwoord weens ’n swak realiteitsbewussyn nie. Dit kan jou en die persoon wat jou bloed ontvang, in gevaar stel.",
+      "pulseQuestionNumber": 47,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 9,
+      "question": "Is jy al ooit met enige van die volgende toestande gediagnoseer: Addison se siekte, Cushing se siekte, sistemiese sklerose, sistiese fibrose, myasthenia gravis, sistemiese sklerodermie, diabetes insipidus, 6GPD-gebrek of enige tipe virale hemorragiese koors (bv. Kongokoors)?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk as jy met enige van die gelysde toestande gediagnoseer is nie, weens die erns van die siekte, die moontlikheid dat jy die skenking nie sal verdra nie, en die risiko van infeksie vir die pasiënt wat jou bloedproduk ontvang.",
+      "pulseQuestionNumber": 49,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 10,
+      "question": "Het jy al ooit motoriese neuronsiekte, veelvuldige sklerose of “Yuppie Griep” gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig sal jy nie bloed kan skenk nie, aangesien die oorsaak van hierdie toestande nie goed verstaan word nie en die oorplasing van jou bloed aan ’n pasiënt ’n onbekende risiko kan inhou.",
+      "pulseQuestionNumber": 39,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 11,
+      "question": "Het jy tans enige komplikasies wat met diabetes geassosieer word, soos niersiekte of makulêre degenerasie in die oë?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie vir jou eie veiligheid, aangesien jou diabetes nie voldoende beheer word nie en jou vloeistofbalans versteur kan word.",
+      "pulseQuestionNumber": 44,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 12,
+      "question": "Het jy al ooit ’n beenmurgoorplanting, stamseloorplanting of orgaanoorplanting gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie, aangesien daar ’n baie klein kans is dat ’n infeksie waarvoor ons nie toets nie, oorgedra kan word via die orgaan- of stamseloorplanting na die persoon wat jou bloed ontvang.",
+      "pulseQuestionNumber": 31,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 13,
+      "question": "Het jy al ooit melanoom, pankreaskanker of lewerkanker gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Skenkers wat hierdie tipes kanker gehad het, mag ongelukkig nooit bloed skenk nie (selfs al is hulle genees), weens die hoër risiko dat die kanker kan terugkeer, of as gevolg van kanker in die beenmurg veroorsaak deur chemoterapie. Skenkers wat met oppervlakkige melanoom (melanoom in situ – beperk tot die boonste laag van die vel) gediagnoseer is, mag ná 5 jaar van remissie bloed skenk.",
+      "pulseQuestionNumber": 32,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 14,
+      "question": "Het jy al ooit kongestiewe hartversaking, Wolff-Parkinson-White-sindroom of permanente hartskade weens rumatiekkoors gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Jy sal ongelukkig nie bloed kan skenk nie, aangesien jou kardiovaskulêre stelsel moontlik nie die bloedskenkproses kan hanteer nie.",
+      "pulseQuestionNumber": 35,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 15,
+      "question": "Het jy al ooit ’n femorale omleidingsoperasie ondergaan, perifere vaskulêre siekte, Buerger se siekte, of meer as een diepveneuse trombose (DVT) of longembolisme gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk as jy voorheen ernstige probleme met jou sirkulasiestelsel gehad het nie, aangesien die prosedure onveilig vir jou mag wees. As jy net een episode van ’n stolsel gehad het (bv. longembolisme of diepveneuse trombose), en geen onderliggende bloedsiekte dit veroorsaak het nie, is jy welkom om te skenk mits jy vir ten minste twee maande nie meer antistolmedikasie gebruik het nie.",
+      "pulseQuestionNumber": 36,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 16,
+      "question": "Het jy al ooit nierversaking, chroniese glomerulêre nefritis, lewersirrose, Cushing se siekte, sistiese fibrose of hepatomegalie (vergrote lewer) gehad?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie as jy een van hierdie ernstige mediese toestande gehad het nie, aangesien die bloedskenkproses onveilig vir jou mag wees, of jou bloed dalk nie geskik is om aan iemand anders toegedien te word nie.",
+      "pulseQuestionNumber": 38,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 17,
+      "question": "Is jy al ooit met sifilis gediagnoseer?",
+      "section": "Permanente Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk nie (selfs al is jy volledig behandel vir sifilis), aangesien daar steeds teenliggaampies in jou bloed kan wees wat tydens toetsing opgespoor word. Al het jy nie ’n aktiewe infeksie nie, veroorsaak hierdie teenliggaampies ’n positiewe uitslag op ons toetsmasjiene.",
+      "pulseQuestionNumber": 29,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 18,
+      "question": "Ly jy tans aan ernstige emfiseem of brongiektase?",
+      "section": "Permanente Uitsluitings",
+      "info": "Mense met ernstige longsiekte mag ongelukkig nie bloed skenk nie, aangesien hulle ’n hoër risiko vir borsinfeksies het wat moontlik aan die pasiënt wat die bloed ontvang, oorgedra kan word.",
+      "pulseQuestionNumber": 43,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 19,
+      "question": "Het jy al ooit kanker gehad, melanoom in situ (beperk tot die boonste laag van die vel), of bestraling, chemoterapie of brakiterapie ontvang vir die behandeling van kanker?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief vyf jaar ná voltooiing van behandeling vir kanker voordat jy bloed skenk, om seker te maak dat die kanker nie terugkeer nie.",
+      "pulseQuestionNumber": 34,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 20,
+      "question": "Het jy die afgelope 3 jaar malaria gehad?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief drie jaar ná voltooiing van behandeling vir malaria voordat jy bloed skenk, weens die risiko van oordrag van malaria deur jou bloedproduk.",
+      "pulseQuestionNumber": 56,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 21,
+      "question": "Malaria Het jy grootgeword in ’n malaria-gebied of -land (insluitend Zimbabwe, Botswana of Eswatini)?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Neem asseblief kennis dat ons hierdie inligting benodig om vas te stel of jy 'n risiko inhou om malaria oor te dra deur jou bloedprodukte. Dit is bevind dat mense wat in malaria-gebiede grootgeword het, 'n hoër risiko het om infeksie oor te dra, asook om self weer besmet te raak indien hulle terugkeer na 'n malaria-endemiese gebied.",
+      "pulseQuestionNumber": 58,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 22,
+      "question": "Was jy die afgelope 3 maande in ’n malaria-gebied?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief vier weke nadat jy 'n malaria-endemiese gebied verlaat het voordat jy bloed skenk, en maak seker dat jy geen simptome van infeksie toon nie (soos hoë koors, griepagtige simptome of hoofpyn). Jy is welkom om bronplasma te skenk selfs al het jy onlangs 'n malaria-gebied verlaat – bespreek dit asseblief met die kliniekverpleegkundige.",
+      "pulseQuestionNumber": 57,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 23,
+      "question": "V11. Het jy die afgelope 3 jaar enige tipe breinoperasie ondergaan?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief drie jaar ná 'n breinoperasie voordat jy bloed skenk, mits daar geen komplikasies ná die operasie was nie (bv. epilepsie, groot geheueprobleme of ander beduidende gestremdheid).",
+      "pulseQuestionNumber": 28,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 24,
+      "question": "Het jy die afgelope 2 jaar brucellose gehad?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief twee jaar ná voltooiing van behandeling vir brucellose voordat jy bloed skenk, weens die risiko dat hierdie infeksie deur jou bloedproduk oorgedra kan word.",
+      "pulseQuestionNumber": 24,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 25,
+      "question": "Het jy die afgelope 2 jaar neotigason, neomerkasool of gouddragende medikasie gebruik vir die behandeling van psoriase, artritis of hipertireose?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Hierdie medikasie kan deur jou bloedproduk aan 'n pasiënt oorgedra word, en mag die ontwikkeling van 'n fetus beïnvloed indien dit aan 'n swanger vrou oorgedra word. Wag asseblief twee jaar nadat jy hierdie medikasie gestaak het voordat jy bloed skenk.",
+      "pulseQuestionNumber": 26,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 26,
+      "question": "Het jy die afgelope 2 jaar tuberkulose (TB) gehad?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief twee jaar ná voltooiing van TB-behandeling voordat jy bloed skenk, weens die risiko dat hierdie infeksie deur jou bloed oorgedra kan word.",
+      "pulseQuestionNumber": 25,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 27,
+      "question": "Is jy die afgelope jaar behandel vir plaveiselkarsinoom van die vel?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief 12 maande vanaf die tyd wat die letsel verwyder is voordat jy bloed skenk. Dit is om te verseker dat die velkanker nie terugkeer nie.",
+      "pulseQuestionNumber": 23,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 28,
+      "question": "Het jy die afgelope jaar medikasie gebruik (bv. metotreksaat, biologiese middels) om ’n outo-immuunsiekte te behandel (soos rumatoïede artritis, ulseratiewe kolitis of lupus) of tamoksifen gebruik vir die behandeling van borskanker?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Hierdie medikasie kan deur jou bloedproduk aan ’n pasiënt oorgedra word en mag die ontwikkeling van ’n fetus beïnvloed indien dit aan ’n swanger vrou oorgedra word. Wag asseblief een jaar nadat jy hierdie medikasie gestaak het voordat jy bloed skenk. Skenkers met outo-immuunsiektes moet slegs bloed skenk as hulle vir ten minste een jaar simptoomvry is en nie meer medikasie gebruik nie (behalwe eenvoudige anti-inflammatoriese middels).",
+      "pulseQuestionNumber": 22,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 29,
+      "question": "Het jy die afgelope jaar deelgeneem aan ’n dwelmproef, entstofproef of kliniese navorsing?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief 12 maande nadat jy aan die kliniese proef deelgeneem het voordat jy bloed skenk, aangesien dit nie bekend is of die behandeling wat ondersoek is, die pasiënt wat jou bloed ontvang, kan benadeel nie.",
+      "pulseQuestionNumber": 21,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 30,
+      "question": "Het jy die afgelope 6 maande groot hartchirurgie ondergaan (bv. hartstent, pasaangeër-inplanting, omleidings-oorplanting of klepvervanging)?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Jy is welkom om ses maande ná die operasie bloed te skenk om jou kardiovaskulêre stelsel kans te gee om te herstel, mits jy fiks is en geen voortgesette simptome ervaar nie. Jy kan bloed skenk met ’n pasaangeër mits jou dokter skriftelike toestemming gee en bevestig dat dit ’n ‘eenvoudige’ pasaangeër is.",
+      "pulseQuestionNumber": 20,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 31,
+      "question": "Het jy die afgelope 6 maande kauterisasie (’n LLETZ-prosedure) van die serviks ondergaan?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief ses maande ná hierdie prosedure en voorsien ’n duidelike histologieverslag voordat jy bloed mag skenk. Hierdie inligting is nodig om die moontlike verspreiding van die menslike papilloomvirus (HPV) deur jou bloedproduk te voorkom.",
+      "pulseQuestionNumber": 19,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 32,
+      "question": "Het jy die afgelope 3 maande enige medikasie (insluitend tradisionele medikasie) mondelings of per inspuiting gebruik?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Neem asseblief kennis dat ons hierdie inligting benodig aangesien klein hoeveelhede medikasie deur jou bloed aan die pasiënt oorgedra kan word. Sekere middels kan veral gevaarlik wees vir babas en swanger vroue.",
+      "pulseQuestionNumber": 12,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 33,
+      "question": "Is jy die afgelope 3 maande in ’n hospitaal opgeneem?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Jou geskiktheid om bloed te skenk hang van die rede waarom jy in die hospitaal opgeneem is af. As jy ’n operasie of ondersoek gehad het, sal jou wagtyd bepaal word deur die aard van die prosedure en hoe lank jy in die hospitaal gebly het. Bespreek dit asseblief met die suster by die kliniek.",
+      "pulseQuestionNumber": 14,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 34,
+      "question": "Is jy die afgelope 3 maande behandel vir basale selkarsinoom (’n tipe velkanker)?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief drie maande vanaf die tyd van volledige verwydering van die letsel voordat jy bloed skenk, om te verseker dat die wond genees is en dat daar geen infeksie is nie.",
+      "pulseQuestionNumber": 18,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 35,
+      "question": "Vir vroue: Het jy die afgelope 3 maande ’n baba gehad, ’n miskraam of ’n aborsie ondergaan?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Jy is welkom om drie maande ná die voorval bloed te skenk, mits daar geen komplikasies was nie.",
+      "pulseQuestionNumber": 60,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 36,
+      "question": "Het jy die afgelope 3 maande ’n operasie gehad en is jy op dieselfde dag ontslaan?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Aangesien jy ’n dagoperasie gehad het, wag asseblief een maand voordat jy bloed skenk, mits daar geen komplikasies was nie, jy gesond voel en daar geen tekens van infeksie by die chirurgiese wond is nie.",
+      "pulseQuestionNumber": 15,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 37,
+      "question": "Het jy die afgelope 3 maande ’n operasie gehad en een of meer nagte in die hospitaal oorgebly?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief drie maande ná ’n operasie voordat jy bloed skenk, mits daar geen komplikasies was nie, jy gesond voel en daar geen tekens van infeksie by die chirurgiese wond is nie.",
+      "pulseQuestionNumber": 16,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 38,
+      "question": "Het jy die afgelope 3 maande ’n ondersoek met ’n skoop ondergaan in ’n hospitaal of dokter se spreekkamer?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "As gevolg van ’n baie klein risiko van virale oordrag deur onvoldoende ontsmette skoop-toerusting, moet jy ongelukkig drie maande wag ná enige skoopprosedure voordat jy bloed skenk.",
+      "pulseQuestionNumber": 17,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 39,
+      "question": "Gaan jy binne die volgende 6 weke ’n groot operasie ondergaan?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Moet asseblief nie bloed skenk as jy binnekort ’n groot operasie ondergaan nie (binne die volgende ses weke). Die tipe operasie en tydsduur van hospitalisasie sal bepaal wanneer jy weer bloed mag skenk.",
+      "pulseQuestionNumber": 27,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 40,
+      "question": "Het jy die afgelope 30 dae diarree of braking gehad wat langer as 24 uur geduur het?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Ongelukkig mag jy vir een maand ná herstel nie bloed skenk nie, aangesien daar ’n hoë risiko is van die oordrag van gastro-intestinale virusse deur jou bloedproduk aan die pasiënt. As die diarree en braking minder as 24 uur geduur het, moet jy twee dae wag ná herstel voordat jy bloed skenk.",
+      "pulseQuestionNumber": 10,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 41,
+      "question": "Het jy die afgelope 30 dae ’n entstof of immunisering ontvang vir BCG, waterpokkies, masels, MMR, pneumokokke, polio (mondelings), rubella, gordelroos, geelkoors of kinkhoes?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief een maand nadat jy ’n lewende, geïnaktiveerde entstof ontvang het voordat jy bloed skenk.",
+      "pulseQuestionNumber": 11,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 42,
+      "question": "Het jy ‘n immunisering of entstof vir hepatitis B ontvang?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief 7 dae ná ’n hepatitis B-entstof inenting voordat jy bloed skenk, aangesien die teenliggaampies wat in jou bloed gevorm word ons toetsmetodes kan beïnvloed.",
+      "pulseQuestionNumber": 52,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 43,
+      "question": "Het jy die afgelope 24 uur ’n inenting of immunisering ontvang vir cholera, difterie, griep, hepatitis A, menslike papilloomvirus (HPV), COVID, respiratoriese sinsitiumvirus (RSV), meningitis, polio (inspuiting), hondsdolheid, varkgriep, tifus of buiktyfus?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Wag asseblief 24 uur nadat jy een van hierdie entstowwe ontvang het voordat jy bloed skenk. Hoewel daar geen risiko vir die pasiënt is wat jou bloed ontvang nie, kan jy newe-effekte van die entstof ervaar wat moontlik deur bloedskenking vererger word.",
+      "pulseQuestionNumber": 5,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 44,
+      "question": "Het jy geelsug of hepatitis gehad ná die ouderdom van een jaar?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Neem asseblief kennis dat dit belangrik is vir die bloeddiens om te bevestig of jy al ooit hepatitis gehad het, aangesien hierdie virusse moontlik aan die pasiënt oorgedra kan word deur jou bloedprodukte. Toetse sal gedoen word om te bepaal of daar tekens van ’n huidige of vorige infeksie in jou bloed is, en jy sal oor die resultate ingelig word.",
+      "pulseQuestionNumber": 53,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 45,
+      "question": "Was jy die afgelope 3 maande in seksuele kontak of het jy saam met iemand gewoon wat hepatitis het?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Neem asseblief kennis dat hepatitis na noue kontakte oorgedra kan word. Dit is belangrik vir die bloeddiens om te bevestig of jy aan hepatitis blootgestel is, aangesien hierdie infeksies moontlik aan die pasiënt wat jou bloedprodukte ontvang, oorgedra kan word. Toetse sal gedoen word om te bepaal of daar hepatitis-infeksie in jou bloed is, en jy sal ingelig word.",
+      "pulseQuestionNumber": 54,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 46,
+      "question": "Het jou dokter jou aangeraai om bloed te skenk om ’n spesifieke mediese toestand te behandel, soos hoë ystervlakke, “dik bloed”, polisitemie of haemochromatose?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Neem asseblief kennis dat hierdie inligting vir die bloeddiens belangrik is, aangesien daar sekere mediese toestande is waarvoor bloedskenking as ’n behandelingsmetode aanbeveel word, maar die bloed nie veilig is vir oorplasing aan ander pasiënte nie (bv. polisitemia vera). Vra gerus die kliniekpersoneel om dit in meer detail aan jou te verduidelik indien nodig.",
+      "pulseQuestionNumber": 51,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 47,
+      "question": "Vir vroue: Is jy swanger of ondergaan jy vrugbaarheidsbehandeling?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk terwyl jy swanger is of vrugbaarheidsbehandeling ontvang nie, aangesien bloedskenking jou in gevaar kan stel vir floute en moontlike beserings.",
+      "pulseQuestionNumber": 59,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 48,
+      "question": "Vir vroue: Borsvoed jy tans?",
+      "section": "Langtermyn-Uitsluitings",
+      "info": "Ongelukkig mag jy nie bloed skenk as jy uitsluitlik borsvoed nie (d.w.s. as jou baba afhanklik is van borsmelk en nog nie vaste kos of formule begin gebruik het nie), aangesien bloedskenking jou vloeistofbalans kan beïnvloed.",
+      "pulseQuestionNumber": 61,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 49,
+      "question": "Het jy die afgelope 2 jaar inspuitbare medikasie gebruik of aan ’n proefstudie deelgeneem om die verspreiding van MIV te voorkom (bv. inspuitbare PrEP)?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Jy mag ongelukkig nie bloed skenk vir 2 jaar ná die laaste gebruik van inspuitbare PrEP vir die voorkoming van MIV-oordrag nie. Dit is omdat hierdie inspuitbare antiretrovirale medikasie dit baie moeilik maak om MIV-infeksie in jou bloed op te spoor, en die toetse wat ons in dié tydperk uitvoer, mag dus nie akkuraat wees nie.",
+      "pulseQuestionNumber": 2,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 50,
+      "question": "Het jy die afgelope 3 maande ’n tatoeëermerk, gaatjies enige plek op jou lyf, nat geuttrek of permanente grimering laat aanbring?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná enige van hierdie prosedures, aangesien daar ’n klein risiko is dat virale infeksies deur onvoldoende ontsmette toerusting opgedoen en dan via jou bloedprodukte aan die pasiënt oorgedra kan word.",
+      "pulseQuestionNumber": 3,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 51,
+      "question": "Het jy die afgelope 3 maande aan Raatib deelgeneem, rituele littekens of besnydenis ondergaan, 'n steekwond opgedoen of aan bloeddeling deelgeneem?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná die voorval om die risiko van ongemerkte bloedgedraagde infeksies wat via jou bloedproduk oorgedra kan word, te vermy.",
+      "pulseQuestionNumber": 4,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 52,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande ’n naaldprikbesering, veldeurdringende besering, blootoogspatsel of velkontak met iemand anders se bloed gehad?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná die voorval om die risiko van ongemerkte bloedgedraagde infeksies wat via jou bloedproduk oorgedra kan word, te vermy.",
+      "pulseQuestionNumber": 8,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 53,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande ’n bloedtransfusie, orgaanoorplanting of enige tipe bloedproduk ontvang?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande nadat jy ’n bloedoortapping of enige tipe bloedproduk ontvang het voordat jy bloed skenk, om die risiko van ongemerkte bloedgedraagde infeksies wat via jou bloedproduk oorgedra kan word, te vermy. Neem asseblief kennis dat jy nie bloed mag skenk as jy ’n orgaanoorplanting ontvang het nie. As jy die seksmaat is van iemand wat ’n orgaanoorplanting, bloedtransfusie of enige tipe bloedproduk ontvang het, wag asseblief ook 3 maande voordat jy bloed skenk weens die moontlike risiko van infeksie-oordrag.",
+      "pulseQuestionNumber": 7,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 54,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande antiretrovirale (ARV) medikasie gebruik as behandeling vir MIV of om infeksie te voorkom (bv. PrEP of PEP)?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande nadat jy hierdie medikasie gestaak het voordat jy bloed skenk. As jy die seksmaat is van iemand wat ARV-middels gebruik het, wag asseblief ook 3 maande vanaf die tyd dat jou maat dit gestaak het.",
+      "pulseQuestionNumber": 9,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 55,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande anaboliese steroïede per inspuiting gebruik vir liggaamsbou-doeleindes?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná jy of jou seksmaat inspuitbare steroïede gebruik het, om die risiko van ongemerkte bloedgedraagde infeksie wat via jou bloedproduk oorgedra kan word, te voorkom.",
+      "pulseQuestionNumber": 5,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 56,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande dwelms vir ontspannings-/partytjie doeleindes, of ‘straat dwelms’ per neus of mond gebruik?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande nadat jy of jou seksmaat ontspanningsdwelms gebruik het. Dit is moontlik dat jy (of jou seksmaat) aan hoërisikogedrag deelgeneem het terwyl jy onder die invloed was en dit nie kan onthou nie, wat die veiligheid van jou bloedprodukte in gevaar kan stel. Daar is ook ’n risiko dat infeksies via intraveneuse dwelms oorgedra kan word wat die veiligheid van die persoon wat jou bloed ontvang, kan benadeel.",
+      "pulseQuestionNumber": 6,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 57,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande enige seksueel oordraagbare siekte (SOS) gehad, insluitend genitale herpes, gonorree (druip) of menslike papilloomvirus (HPV)?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande nadat jy of jou seksmaat behandeling vir ’n SOS (seksueel oordraagbare siekte) voltooi het, om te verhoed dat hierdie infeksie aan die pasiënt oorgedra word via jou bloedproduk.",
+      "pulseQuestionNumber": 10,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 58,
+      "question": "Het jy die afgelope 3 maande (met of sonder ’n kondoom) seksuele kontak met ’n nuwe persoon gehad?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande nadat jy vir die eerste keer seksuele kontak met ’n nuwe persoon gehad het voordat jy bloed skenk. Indien nie, kan seksueel oordraagbare siektes (soos MIV) moontlik nie deur ons toetse opgespoor word nie en via jou bloedproduk aan ’n pasiënt oorgedra word.",
+      "pulseQuestionNumber": 11,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 59,
+      "question": "Het jy (of jou seksmaat) die afgelope 3 maande (met of sonder ’n kondoom) seksuele kontak met meer as een persoon gehad?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande vanaf jou (of jou seksmaat se) laaste seksuele kontak met ’n nuwe persoon of met meer as een persoon. Neem asseblief kennis dat seksuele kontak met meer as een persoon jou of jou maat aan ’n groter risiko blootstel om ’n seksueel oordraagbare siekte op te doen, wat die veiligheid van jou bloedprodukte kan beïnvloed.",
+      "pulseQuestionNumber": 12,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 60,
+      "question": "Is jy in ’n permanente verhouding met meer as een persoon (d.w.s. ’n poligame verhouding)?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Volgens internasionale bloedskenkingsriglyne mag ons nie bloed aanvaar van skenkers in poligame verhoudings nie, aangesien seksuele kontak met meer as een persoon jou aan ’n hoër risiko blootstel om ’n seksueel oordraagbare siekte op te doen, wat die veiligheid van jou bloedprodukte kan beïnvloed.",
+      "pulseQuestionNumber": 17,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 61,
+      "question": "Het jy die afgelope 3 maande (met of sonder ’n kondoom) seksuele kontak gehad met iemand wat positief getoets het vir MIV?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná jou laaste seksuele kontak met iemand wat MIV-positief is voordat jy bloed skenk, aangesien ’n moontlike infeksie dalk nie deur ons toetse opgespoor word nie en deur jou bloedproduk aan ’n pasiënt oorgedra kan word.",
+      "pulseQuestionNumber": 13,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 62,
+      "question": "Is jy in ’n permanente verhouding met iemand wat positief getoets het vir MIV?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Jy mag ongelukkig nie bloed skenk terwyl jy seksuele kontak het met iemand wat MIV-positief is nie, weens die hoër risiko dat MIV aan jou oorgedra kan word deur jou seksmaat en dan via jou bloedproduk aan ’n pasiënt oorgedra kan word.",
+      "pulseQuestionNumber": 18,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 63,
+      "question": "Het jy die afgelope 3 maande (met of sonder ’n kondoom) seksuele kontak gehad met iemand wat geld, dwelms of ander gunsies vir seks aanvaar?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande ná seksuele kontak met hierdie persoon voordat jy bloed skenk, weens die hoër risiko om ’n seksueel oordraagbare siekte op te doen en die moontlikheid dat dit die veiligheid van jou bloedprodukte kan benadeel.",
+      "pulseQuestionNumber": 14,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 64,
+      "question": "Het jy die afgelope 3 maande (met of sonder ’n kondoom) geld, dwelms of gunsies vir seks ontvang, of is jy ’n sekswerker?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande voordat jy bloed skenk indien jy geld, dwelms of gunsies vir seks ontvang het. Sekswerkers mag nie bloed skenk nie weens die verhoogde beroepsrisiko om seksueel oordraagbare siektes op te doen.",
+      "pulseQuestionNumber": 15,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 65,
+      "question": "Is jy die afgelope 3 maande (met of sonder ’n kondoom) seksueel aangerand?",
+      "section": "Lewenstyl-Uitsluitings",
+      "info": "Wag asseblief 3 maande voordat jy bloed skenk, aangesien daar ’n risiko kan wees dat ’n ongemerkte infeksie via jou bloedproduk aan die pasiënt oorgedra word.",
+      "pulseQuestionNumber": 16,
+      "pulseSection": "Leefstylvraag"
+    },
+    {
+      "questionNumber": 66,
+      "question": "Gaan jy binne die volgende 24 uur betrokke wees by enige van die volgende aktiwiteite: Bestuur van ’n openbare of swaardiensvoertuig, werk op steierwerk, of die gebruik van elektriese gereedskap?",
+      "section": "Kortste Uitsluitings",
+      "info": "Moet asseblief nie bloed skenk as jy een van hierdie take binne die volgende 24 uur moet uitvoer nie, aangesien daar ’n risiko is van ’n vertraagde floutes ná jou skenking, wat jou en ander in gevaar kan stel.",
+      "pulseQuestionNumber": 1,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 67,
+      "question": "Gaan jy binne die volgende 3 dae betrokke wees by enige van die volgende aktiwiteite: Valskermspring, diepsee-duik, vliegtuig vlieg of bergklim?",
+      "section": "Kortste Uitsluitings",
+      "info": "Moet asseblief nie bloed skenk as jy een van hierdie take binne die volgende 72 uur moet uitvoer nie, aangesien daar ’n risiko is van ’n vertraagde floutes ná jou skenking, wat jou en ander in gevaar kan stel.",
+      "pulseQuestionNumber": 3,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 68,
+      "question": "Gaan jy binne die volgende 24 uur ’n passasier wees op ’n internasionale vlug?",
+      "section": "Kortste Uitsluitings",
+      "info": "Moet asseblief nie bloed skenk een dag voor ’n internasionale vlug nie, aangesien jy ’n vertraagde floutes aan boord van die vliegtuig kan ervaar.",
+      "pulseQuestionNumber": 2,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 69,
+      "question": "Gaan jy binne die volgende 7 dae aan ’n groot sportbyeenkoms deelneem (bv. ’n volmarathon of fietsresies van meer as 100 km)?",
+      "section": "Kortste Uitsluitings",
+      "info": "Let asseblief daarop dat bloedskenking jou fisieke prestasie kan beïnvloed of jou risiko van dehidrasie kan verhoog. Jy word aangeraai om nie bloed te skenk een week voor of drie dae ná ’n groot sportbyeenkoms nie.",
+      "pulseQuestionNumber": 4,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 70,
+      "question": "Het jy die afgelope 7 dae enige soort infeksie of oop wond gehad wat antibiotiese behandeling vereis het?",
+      "section": "Kortste Uitsluitings",
+      "info": "Weens die moontlike risiko dat infeksie via jou bloed aan die pasiënt oorgedra kan word, mag jy ongelukkig nie bloed skenk vir 7 dae ná voltooiing van antibiotiese behandeling en nadat jou simptome verdwyn het nie.",
+      "pulseQuestionNumber": 8,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 71,
+      "question": "Het jy die afgelope 3 dae ’n seer keel, loopneus, hoes of koors gehad?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jy mag ongelukkig nie bloed skenk as jy die afgelope drie dae hierdie simptome gehad het nie, aangesien daar ’n risiko is dat infeksie via jou bloedproduk oorgedra kan word, of aan ander skenkers of personeel in die kliniek. As jy antibiotika gebruik het, moet jy 7 dae wag ná voltooiing van die behandeling voordat jy bloed skenk.",
+      "pulseQuestionNumber": 7,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 72,
+      "question": "Het jy die afgelope 3 dae enige pynstillers, anti-inflammatoriese middels of aspirien (insluitend Ecotrin) geneem?",
+      "section": "Kortste Uitsluitings",
+      "info": "Neem asseblief kennis dat hierdie medikasie die funksionering van ’n tipe bloedsel, naamlik 'bloedplaatjies', beïnvloed. Dit is belangrik dat ons weet of jy onlangs hierdie medikasie geneem het, sodat geen bloedplaatjieprodukte uit jou bloed gemaak word nie.",
+      "pulseQuestionNumber": 6,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 73,
+      "question": "Was jy die afgelope 3 maande by die tandarts?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jy sal nie toegelaat word om bloed te skenk tydens die volgende tydperke nie: <br>24 uur ná ’n roetine-ekstraksie, vulling of skoonmaak; <br>3 dae ná ’n kroon- of wortelkanaalbehandeling; <br>maand ná die verwydering van ’n verstandtand en<br>3 maande ná tandinplantings of tandvleischirurgie.",
+      "pulseQuestionNumber": 13,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 74,
+      "question": "Het jy die afgelope 7 dae Botox, akupunktuur, kollageeninspuitings of droë naaldterapie gehad?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jy is welkom om bloed te skenk mits die prosedure deur ’n geregistreerde praktisyn uitgevoer is met weggooinaalde. Indien nie, moet jy 3 maande ná die prosedure wag.",
+      "pulseQuestionNumber": 9,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 75,
+      "question": "Het jy tans asma of ander chroniese longsiektes (bv. COPD)?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jou geskiktheid om bloed te skenk sal afhang van of jy gemaklik kan asemhaal in rus en van jou medikasiegebruik.",
+      "pulseQuestionNumber": 42,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 76,
+      "question": "Het jy al ooit chroniese niersiekte gehad?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jy moet ongelukkig nie bloed skenk nie weens die risiko dat die skenking jou vloeistofbalans versteur en jou niere onder druk plaas.",
+      "pulseQuestionNumber": 41,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 77,
+      "question": "Kry jy tans aanvalle (d.w.s. stuiptrekkings of konvulsies)?",
+      "section": "Kortste Uitsluitings",
+      "info": "Jy mag ongelukkig slegs bloed skenk as jy die afgelope twee jaar geen aanval gehad het nie en geen anti-epileptiese medikasie gebruik het nie. Die bloedskenkingsprosedure kan moontlik ’n aanval veroorsaak indien hierdie toestand nie in remissie is nie.",
+      "pulseQuestionNumber": 45,
+      "pulseSection": "Gesondheidsvraag"
+    },
+    {
+      "questionNumber": 78,
+      "question": "Het jy of jou seksmaat die afgelope 3 maande buite Suid-Afrika gereis?",
+      "section": "Kortste Uitsluitings",
+      "info": "Neem asseblief kennis dat weens die uitbreking van infeksies in verskeie dele van die wêreld, dit nuttig is vir die bloeddiens om vas te stel of jy of jou seksmaat aan ’n moontlike infeksierisiko blootgestel is wat die veiligheid van jou bloedprodukte kan beïnvloed.",
+      "pulseQuestionNumber": 55,
+      "pulseSection": "Gesondheidsvraag"
+    }
+  ]
+}

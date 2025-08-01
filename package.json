@@ -1,0 +1,19 @@
+{
+  "name": "wcbs-translation-mapper",
+  "version": "1.0.0",
+  "description": "A simple console app to map WCBS's translation data to it's expected structure",
+  "main": "wtm.js",
+  "bin": {
+    "wtm": "./bin/wtm.js"
+  },
+  "scripts": {
+    "start": "node bin/wtm.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "json",
+    "console",
+    "cli"
+  ],
+  "author": "Bradley Deans"
+}
