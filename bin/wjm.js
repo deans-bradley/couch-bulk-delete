@@ -27,7 +27,7 @@ function parseArgs() {
   const inputFile = args[1];
   let outputFile = null;
 
-  for (let i = 1; i < args.length; i++) {
+  for (let i = 2; i < args.length; i++) {
     if (!outputFile && !args[i].startsWith('--')) {
       outputFile = args[i];
     }
