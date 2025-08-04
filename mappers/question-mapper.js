@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-export async function mapTranslations(inputFile, outputFile) {
+export async function mapQuestions(inputFile, outputFile) {
   return new Promise((resolve, reject) => {
     if (!fs.existsSync(inputFile)) {
       reject(new Error(`Input file not found: ${inputFile}`));
@@ -20,28 +20,37 @@ export async function mapTranslations(inputFile, outputFile) {
         return;
       }
 
-      const questionnaire = data.questionnaire;
-      let translations = [];
+      let questions = [];
 
-      for (let i = 0; i < questionnaire.length; i++) {
-        const questionNumber = questionnaire[i].questionNumber;
-        const keyNumber = questionNumber < 10 ? `00${questionNumber}` : `0${questionNumber}`;
-        const key = `mob_questionnaire-Msg_${keyNumber}`;
-        const languageId = '7f3db8fc62d20aa75379aa7c007b9806'; // afrikaans
-        const compositeKey = `${key}__${languageId}`;
-
-        const questionTranslation = {
-          Key: key,
-          LanguageId: languageId,
-          CompositeKey: compositeKey,
-          Value: questionnaire[i].info,
-          $doctype: 'Translation'
+      for (let i = 0; i < data.length; i++) {
+        const question = {
+          Nr: data[i].value.Nr,
+          QuestionTextKey: data[i].value.QuestionTextKey,
+          MessageKey: data[i].value.MessageKey,
+          QuestionSectionId: data[i].value.QuestionSectionId,
+          DeferralDuration: data[i].value.DeferralDuration,
+          RequestDate: data[i].value.RequestDate,
+          RequestDateRange: data.value[i].RequestDateRange,
+          RequestOnlyFutureDates: data[i].value.RequestOnlyFutureDates,
+          RequestOnlyPastDates: data[i].value.RequestOnlyPastDates,
+          RequestCountry: data[i].value.RequestCountry,
+          RequestMalariaCountry: data[i].value.RequestMalariaCountry,
+          RequestText: data[i].value.RequestText,
+          ShowContactNurse: data[i].value.ShowContactNurse,
+          ShowSensitivityNotification: data[i].value.ShowSensitivityNotification,
+          ShowTherapeuticDonorNotification: data[i].value.ShowTherapeuticDonorNotification,
+          ShowHEPQuery: data[i].value.ShowHEPQuery,
+          IsSexualNature: data[i].value.IsSexualNature,
+          IsFitnessLetterRequired: data[i].value.IsFitnessLetterRequired,
+          PulseQuestionOrder: data[i].value.PulseQuestionOrder,
+          PulseQuestionSectionId: data[i].value.PulseQuestionSectionId,
+          $doctype: "Question"
         };
 
-        translations.push(questionTranslation);
+        questions.push(question);
       }
 
-      const jsonOutput = JSON.stringify(translations, null, 2)
+      const jsonOutput = JSON.stringify(questions, null, 2)
 
       fs.writeFile(outputFile, jsonOutput, 'utf8', (writeErr) => {
         if (writeErr) {
