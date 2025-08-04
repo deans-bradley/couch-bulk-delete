@@ -4,7 +4,7 @@
   "description": "A simple console app to map WCBS's JSON data to it's expected structure",
   "main": "wjm.js",
   "bin": {
-    "wtm": "./bin/wjm.js"
+    "wjm": "./bin/wjm.js"
   },
   "scripts": {
     "start": "node bin/wjm.js",
