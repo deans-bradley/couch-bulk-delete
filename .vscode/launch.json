@@ -5,7 +5,7 @@
             "type": "node",
             "request": "launch",
             "program": "${workspaceFolder}/bin/cbd.js",
-            "args": ["question"],
+            "args": ["Question", "GetAll"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "skipFiles": ["<node_internals>/**"]
