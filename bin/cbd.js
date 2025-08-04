@@ -1,6 +1,6 @@
 // #!/usr/bin/env node
 
-import couch from '../src/couch-client';
+import couch from '../src/couch-client.js';
 
 function showUsage() {
   console.log('Couch Bulk Delete');
