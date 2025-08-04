@@ -1,6 +1,6 @@
 {
   "name": "couch-bulk-delete",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "description": "A simple console app that perfoms a bulk delete in CouchDB",
   "type": "module",
   "main": "cbd.js",
