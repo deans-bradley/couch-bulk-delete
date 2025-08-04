@@ -1,21 +1,11 @@
 {
     "configurations": [
         {
-            "name": "wtm",
+            "name": "wjm",
             "type": "node",
             "request": "launch",
-            "program": "${workspaceFolder}/bin/wtm.js",
-            "args": ["questionnaire.json"],
-            "console": "integratedTerminal",
-            "cwd": "${workspaceFolder}",
-            "skipFiles": ["<node_internals>/**"]
-        },
-        {
-            "name": "wtm (Custom Args)",
-            "type": "node",
-            "request": "launch",
-            "program": "${workspaceFolder}/bin/wtm.js",
-            "args": [],
+            "program": "${workspaceFolder}/bin/wjm.js",
+            "args": ["test.json"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "skipFiles": ["<node_internals>/**"]

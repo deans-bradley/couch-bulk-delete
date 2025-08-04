@@ -1,13 +1,13 @@
 {
-  "name": "wcbs-translation-mapper",
+  "name": "wcbs-json-mapper",
   "version": "1.0.0",
-  "description": "A simple console app to map WCBS's translation data to it's expected structure",
-  "main": "wtm.js",
+  "description": "A simple console app to map WCBS's JSON data to it's expected structure",
+  "main": "wjm.js",
   "bin": {
-    "wtm": "./bin/wtm.js"
+    "wtm": "./bin/wjm.js"
   },
   "scripts": {
-    "start": "node bin/wtm.js",
+    "start": "node bin/wjm.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [

@@ -4,12 +4,12 @@ const fs = require('fs');
 const path = require('path');
 
 function showUsage() {
-    console.log('WCBS Translation Mapper');
-    console.log('Usage: node bin/wtm.js <input.json> [output.json] [options]');
+    console.log('WCBS JSON Mapper');
+    console.log('Usage: node bin/wjm.js <input.json> [output.json] [options]');
     console.log('');
     console.log('Examples:');
-    console.log('  node bin/wtm.js data.csv');
-    console.log('  node bin/wtm.js data.csv output.json');
+    console.log('  node bin/wjm.js data.csv');
+    console.log('  node bin/wjm.js data.csv output.json');
     console.log('');
     console.log('Options:');
     console.log('  --help                Show this help message');
@@ -65,7 +65,7 @@ async function mapTranslations(inputFile, outputFile) {
             for (let i = 0; i < questionnaire.length; i++) {
                 const questionNumber = questionnaire[i].questionNumber;
                 const keyNumber = questionNumber < 10 ? `00${questionNumber}` : `0${questionNumber}`;
-                const key = `mob_questionnaire-Txt_${keyNumber}`;
+                const key = `mob_questionnaire-Msg_${keyNumber}`;
                 const languageId = '7f3db8fc62d20aa75379aa7c007b9806'; // afrikaans
                 const compositeKey = `${key}__${languageId}`;
 
@@ -73,7 +73,7 @@ async function mapTranslations(inputFile, outputFile) {
                     Key: key,
                     LanguageId: languageId,
                     CompositeKey: compositeKey,
-                    Value: questionnaire[i].question,
+                    Value: questionnaire[i].info,
                     $doctype: 'Translation'
                 };
 
