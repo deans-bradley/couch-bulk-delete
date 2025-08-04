@@ -1,11 +1,11 @@
 {
     "configurations": [
         {
-            "name": "wjm",
+            "name": "cbd",
             "type": "node",
             "request": "launch",
-            "program": "${workspaceFolder}/bin/wjm.js",
-            "args": ["question", "./test/questions.json"],
+            "program": "${workspaceFolder}/bin/cbd.js",
+            "args": ["question"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "skipFiles": ["<node_internals>/**"]

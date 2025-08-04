@@ -1,20 +1,24 @@
 {
-  "name": "wcbs-json-mapper",
+  "name": "couch-bulk-delete",
   "version": "1.0.2",
-  "description": "A simple console app to map WCBS's JSON data to it's expected structure",
+  "description": "A simple console app that perfoms a bulk delete in CouchDB",
   "type": "module",
-  "main": "wjm.js",
+  "main": "cbd.js",
   "bin": {
-    "wjm": "./bin/wjm.js"
+    "cbd": "./bin/cbd.js"
   },
   "scripts": {
-    "start": "node bin/wjm.js",
+    "start": "node bin/cbd.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [
-    "json",
+    "couchdb",
     "console",
     "cli"
   ],
-  "author": "Bradley Deans"
+  "author": "Bradley Deans",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "nano": "^10.1.4"
+  }
 }
