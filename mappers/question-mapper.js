@@ -30,7 +30,7 @@ export async function mapQuestions(inputFile, outputFile) {
           QuestionSectionId: data[i].value.QuestionSectionId,
           DeferralDuration: data[i].value.DeferralDuration,
           RequestDate: data[i].value.RequestDate,
-          RequestDateRange: data.value[i].RequestDateRange,
+          RequestDateRange: data[i].value.RequestDateRange,
           RequestOnlyFutureDates: data[i].value.RequestOnlyFutureDates,
           RequestOnlyPastDates: data[i].value.RequestOnlyPastDates,
           RequestCountry: data[i].value.RequestCountry,

@@ -5,7 +5,7 @@
             "type": "node",
             "request": "launch",
             "program": "${workspaceFolder}/bin/wjm.js",
-            "args": ["translation", "./test/questionnaire.json"],
+            "args": ["question", "./test/questions.json"],
             "console": "integratedTerminal",
             "cwd": "${workspaceFolder}",
             "skipFiles": ["<node_internals>/**"]
