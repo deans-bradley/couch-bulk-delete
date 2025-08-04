@@ -1,7 +1,8 @@
 {
   "name": "wcbs-json-mapper",
-  "version": "1.0.0",
+  "version": "1.0.2",
   "description": "A simple console app to map WCBS's JSON data to it's expected structure",
+  "type": "module",
   "main": "wjm.js",
   "bin": {
     "wjm": "./bin/wjm.js"

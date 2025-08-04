@@ -1,8 +1,7 @@
 // #!/usr/bin/env node
 
-const fs = require('fs');
-const path = require('path');
-const mapTranslations = require('../mappers/translation-mapper');
+import { basename } from 'path';
+import { mapTranslations } from '../mappers/translation-mapper.js';
 
 function showUsage() {
   console.log('WCBS JSON Mapper');
@@ -24,7 +23,8 @@ function parseArgs() {
     process.exit(0);
   }
 
-  const inputFile = args[0];
+  const action = args[0]
+  const inputFile = args[1];
   let outputFile = null;
 
   for (let i = 1; i < args.length; i++) {
@@ -34,10 +34,11 @@ function parseArgs() {
   }
 
   if (!outputFile) {
-    outputFile = path.basename(inputFile, '.json') + '_out.json';
+    outputFile = basename(inputFile, '.json') + '_out.json';
   }
 
   return {
+    action,
     inputFile,
     outputFile
   };
@@ -63,6 +64,4 @@ async function main() {
   }
 }
 
-if (require.main === module) {
-  main();
-}
+main();

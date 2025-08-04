@@ -1,4 +1,4 @@
-const fs = require('fs');
+import { promises as fs } from 'fs';
 
 export async function mapTranslations(inputFile, outputFile) {
   return new Promise((resolve, reject) => {
