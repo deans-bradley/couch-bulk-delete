@@ -2,6 +2,7 @@
 
 import { basename } from 'path';
 import { mapTranslations } from '../mappers/translation-mapper.js';
+import { mapQuestions } from '../mappers/question-mapper.js';
 
 function showUsage() {
   console.log('WCBS JSON Mapper');
@@ -55,6 +56,9 @@ async function main() {
     switch (action) {
       case 'translation':
         await mapTranslations(inputFile, outputFile);
+        break;
+      case 'question':
+        await mapQuestions(inputFile, outputFile);
         break;
     }
 
