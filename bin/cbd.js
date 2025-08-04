@@ -36,8 +36,10 @@ async function main() {
 
 async function deleteByDoctype(doctype) {
   try {
-    const result = await couch.find({
-      selector: { $doctype: doctype },
+    const result = await db.find({
+      selector: { 
+        "$doctype": { "$eq": doctype }
+      },
       fields: ['_id', '_rev']
     });
     
@@ -48,7 +50,7 @@ async function deleteByDoctype(doctype) {
     }));
     
     if (docsToDelete.length > 0) {
-      const deleteResult = await couch.bulk({ docs: docsToDelete });
+      const deleteResult = await db.bulk({ docs: docsToDelete });
       console.log(`Deleted ${docsToDelete.length} documents`);
       return deleteResult;
     } else {
